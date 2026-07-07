@@ -23,27 +23,7 @@ Cognix is a modern, full-stack web application designed to help developers ace t
 *   **Authentication & Security:** JSON Web Tokens (JWT), `bcryptjs` password hashing.
 *   **AI Engine:** Google Gemini API (`gemini-2.0-flash-lite` via `@google/genai` and `@google/generative-ai`).
 
----
 
-## 📸 User Interface Screenshots
-
-### 1. Landing Page
-![Landing Page](./InterviewPrepAI_Screenshots/MainPage.png)
-
-### 2. Sign Up & Authentication
-![Sign Up](./InterviewPrepAI_Screenshots/Signup.png)
-![Login](./InterviewPrepAI_Screenshots/Login.png)
-
-### 3. User Dashboard
-![Dashboard](./InterviewPrepAI_Screenshots/Dashboard.png)
-
-### 4. Custom Mock Interview Session Setup
-![Session Creation](./InterviewPrepAI_Screenshots/SessionCreation.png)
-
-### 5. Interactive Q&A & Concept Breakdowns
-![AI Q&A](./InterviewPrepAI_Screenshots/AIGeneratedQ%26A.png)
-
----
 
 ## 📦 Directory Structure
 
